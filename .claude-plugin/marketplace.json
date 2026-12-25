@@ -1,0 +1,14 @@
+{
+  "name": "explainer-video-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits.",
+  "plugins": [
+    {
+      "name": "explainer-video",
+      "source": "./",
+      "description": "One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits."
+    }
+  ]
+}
