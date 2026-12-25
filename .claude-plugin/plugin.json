@@ -1,0 +1,22 @@
+{
+  "name": "explainer-video",
+  "version": "1.0.0",
+  "description": "One topic in, one short animated video out. Your AI draws it with code: no filming, no video credits.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/explainer-video-skills",
+  "license": "MIT",
+  "keywords": [
+    "animation",
+    "explainer-video",
+    "motion-graphics",
+    "canvas",
+    "video-generation",
+    "ffmpeg",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}
